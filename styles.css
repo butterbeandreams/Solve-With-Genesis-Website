@@ -773,3 +773,20 @@ button { font: inherit; }
 
 /* square institutional controls */
 .btn, .header-cta { border-radius: 0; }
+
+/* Quiet/active mode additions */
+.stat-caption {
+  display: block;
+  margin-top: 0.3rem;
+  font-size: 0.6875rem;
+  line-height: 1.4;
+  letter-spacing: 0.04em;
+  color: var(--muted);
+}
+.principal {
+  margin-top: 1.25rem;
+  font-size: 0.8125rem;
+  letter-spacing: 0.04em;
+  color: var(--silver);
+}
+.hero-links { margin-top: 2rem; }

@@ -1,8 +1,13 @@
 User-agent: *
 Allow: /
+Disallow: /advisory.html
+Disallow: /health-advisory
+Disallow: /coverage
 Disallow: /cycling-program.html
 Disallow: /exercises.html
 Disallow: /principles.html
 Disallow: /phase-1-exercises.html
 Disallow: /phase-2-exercises.html
 Disallow: /phase-3-exercises.html
+
+Sitemap: https://www.solvewithgenesis.com/sitemap.xml
