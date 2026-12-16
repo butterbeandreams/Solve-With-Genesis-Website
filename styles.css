@@ -599,7 +599,8 @@ button { font: inherit; }
   text-transform: uppercase;
   color: var(--accent);
 }
-.case h2 {
+.case h2,
+.case h3 {
   margin-top: 0.65rem;
   max-width: 18ch;
   font-family: var(--font-serif);
@@ -790,3 +791,10 @@ button { font: inherit; }
   color: var(--silver);
 }
 .hero-links { margin-top: 2rem; }
+.case dl + .case-kicker { margin-top: 2rem; }
+.case-kicker + dl { margin-top: 0.65rem; }
+.case .section-lead { max-width: 30rem; }
+.case-single { margin-top: 2rem; max-width: 44rem; }
+.case-single .case-block + .case-block { margin-top: 1.4rem; }
+.page-hero .hero-actions { margin-top: 2rem; }
+.fit-plain { grid-template-columns: 1fr; }

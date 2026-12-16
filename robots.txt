@@ -1,6 +1,5 @@
 User-agent: *
 Allow: /
-Disallow: /advisory.html
 Disallow: /health-advisory
 Disallow: /coverage
 Disallow: /cycling-program.html
